@@ -1,0 +1,125 @@
+:root{
+  --color1: rgba(126, 39, 169, 0.803);
+  --color2: rgba(200, 0, 83, 0.9);
+  --color3: rgba(255, 157, 157, 0.9);
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: url(./bg.jpg) center/cover;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: whitesmoke;
+}
+
+.card{
+background: rgba(0, 0, 0, 0.707);
+width: calc(100% - 15%);
+padding: 20px;
+box-shadow: 1px 4px 11px 9px #000000;
+backdrop-filter: blur(5px);
+position: relative;
+}
+.card::before{
+content: "\2729";
+position: absolute;
+top: 0px;
+left: 50%;
+font-size: 3rem;
+color: var(--color2);
+}
+h1{
+  margin: 10px;
+  font-family: 'Times New Roman', Times, serif;
+}
+.grid-container{
+  display: grid;
+  grid-template-columns: 20% 80%;
+
+
+}
+.polygon{
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+  background: var(--color1);
+  height: 100px;
+  width: 100px;
+  background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}
+.polygon-container{
+  filter: drop-shadow(-1px 10px 3px var(--color3));
+  place-self: center left;
+}
+.polygon::after{
+  content: "Hello";
+  color: var(--color3);
+  position: absolute;
+  background: black;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 100%;
+  text-align: center;
+  padding: 2px;
+}
+p{
+  line-height: 26px;
+  margin: 20px 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp:4;
+  overflow: hidden;
+  text-align: justify;
+}
+p::selection{
+  background: var(--color3);
+  color: black;
+}
+.checkbox-container{
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0 30px;
+}
+input[type="checkbox"]{
+  display: none;
+}
+input[type="checkbox"]:checked + label{
+  background: var(--color3);
+  color: black;
+  transform: scale(1.10);
+  filter: brightness(100%);
+  box-shadow: 1px 0px 7px 3px #000000;;
+}
+label{
+  cursor: pointer;
+  border: 1px solid var(--color3);
+  background: var(--color2);
+  padding: 10px;
+  border-radius: 5px;
+  transition: 0.5s;
+}
+.e-mail{
+  text-align: center;
+  margin-bottom: 20px;
+}
+.e-mail input{
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  transition: 0.3s;
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--color1);
+  width: 35%;
+  max-width: 300px;
+  min-width: 150px;
+
+}
